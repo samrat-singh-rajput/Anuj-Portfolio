@@ -6,18 +6,18 @@
 
 A professional, responsive, and visually polished developer portfolio website for **Anuj Singh Rajput**, a final-year B.Tech Computer Engineering student at Ganpat University, Gujarat.
 
-Live Showcase & Demonstration of technical skills, academic achievements, competitive programming milestones, and real-world full-stack projects including the **Blood Bank & Donor Management System**.
+Live Showcase & Demonstration of technical skills, academic achievements, competitive programming milestones, and real-world full-stack and AI/ML projects including the **Blood Bank & Donor Management System** (with Samrat AI) and **CampusMate AI**.
 
 ---
 
 ## 🌟 Key Features & Sections
 
-- **Hero Section**: Dynamic typing banner highlighting key titles (*Full-Stack Developer, Computer Engineering Student, Software Engineer, Problem Solver*) backed by a sleek dark-themed modern technology background.
-- **About**: Overview of academic credentials (CGPA 8.06/10), competitive programming scores (CodeChef 2,600 / 3,000 | 86%), contact details, and career interests.
-- **Skills Showcase**: Visual breakdown of proficiency across languages and tools (**HTML5, CSS3, JavaScript, PHP, Python, MySQL/DBMS, C/DSA, Java/OOP, Git/GitHub**).
-- **Interactive Resume**: Complete educational timeline, technical coursework, and professional project summaries with direct action buttons.
-- **Projects & Work**: Featured showcase of the **Blood Bank & Donor Management System** with interactive image zoom previews (`GLightbox`), direct links to the **Live Demo** and **GitHub Repository**, and a detailed breakdown page.
-- **Services & Capabilities**: Core competencies offered, including Full-Stack Web Development, Database Design, OOP, DSA, and Cloud Deployment.
+- **Hero Section**: Dynamic typing banner highlighting key titles (*Full-Stack Developer, AI/ML Developer, Computer Engineering Student, Software Engineer, Problem Solver*) backed by a sleek dark-themed modern technology background.
+- **About**: Overview of academic credentials (CGPA 8.06/10), AI/ML & full-stack expertise, competitive programming scores (CodeChef 2,600 / 3,000 | 86%), contact details, and career focus.
+- **Skills Showcase**: Visual breakdown of proficiency across languages, web technologies, databases, core CS fundamentals, and tools (**HTML5, CSS3, Responsive Web Design, JavaScript, PHP, Python, Java, C/DSA, MongoDB Atlas, MySQL/DBMS, OOP, Operating Systems, Git/GitHub, VS Code, XAMPP**), plus AI/ML & project stack (**Scikit-learn, Random Forest, ChromaDB, LangGraph, RAG, Vector Embeddings, Google Gemini, MCP Tool Calling, React, TypeScript, Node.js, Express.js, FastAPI, REST APIs, JWT & Bcrypt**).
+- **Interactive Resume**: Complete educational timeline, technical coursework, professional projects (**Blood Bank & Donor Management System** and **CampusMate AI**), CodeChef assessment, and Simplilearn certifications.
+- **Projects & Work**: Featured showcase of the **Blood Bank & Donor Management System** (with Samrat AI using Google Gemini, RAG, and MCP tool calling) with interactive image zoom previews (`GLightbox`), direct links to the **Live Demo** and **GitHub Repository**, a detailed breakdown page, and a featured card for **CampusMate AI**.
+- **Services & Capabilities**: Core competencies offered, including Full-Stack Web Development, Database Design & Vector Search, OOP, DSA, Responsive UI Design, and AI/ML & RAG Engineering.
 - **Contact & Location**: Interactive Google Map integration (Ganpat University, Gujarat), direct email (`asrajputchauhan@gmail.com`), phone, and social links (GitHub, LinkedIn, Facebook, Instagram).
 
 ---
@@ -68,7 +68,7 @@ iPortfolio/
 - **Frontend Core**: Semantic HTML5, Vanilla CSS3, JavaScript (ES6+)
 - **UI Framework**: Bootstrap 5
 - **Interactive Libraries**: Typed.js, GLightbox, Isotope Layout, Swiper.js, AOS (Animate on Scroll), PureCounter
-- **Featured Backend/Database Technologies Demonstrated**: PHP, Python, MySQL, Relational Database Design
+- **Featured Stack Demonstrated**: React, TypeScript, Node.js, Express.js, MongoDB Atlas, REST APIs, Python, FastAPI, PHP, MySQL, Google Gemini, RAG, LangGraph, ChromaDB, Random Forest ML, Scikit-learn, MCP Tool Calling
 
 ---
 
